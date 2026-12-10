@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Hamdy · Software Engineer</title>
+<meta name="description" content="Ahmed Hamdy is a software engineer in training: C# and object-oriented design on the ASP.NET track at Route Academy in Alexandria, shipping Arabic-first tools and web apps.">
+<meta name="theme-color" content="#060608">
+<meta property="og:title" content="Ahmed Hamdy · Software Engineer">
+<meta property="og:description" content="C# and OOP on the ASP.NET track at Route Academy, and Arabic-first tools that people actually use.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmed-hamdy-dev.netlify.app/">
+<meta property="og:image" content="https://ahmed-hamdy-dev.netlify.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmed Hamdy, software engineer, and the work he has shipped">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ahmed-hamdy-dev.netlify.app/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060608'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23ff5a24'%3EAH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="variant-b">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__mark">AH</span>
+    <span class="loader__bar"><i></i></span>
+    <span class="loader__label">Alexandria, EG</span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Ahmed Hamdy, home">
+      <span class="brand__mark">AH</span>
+      <span class="brand__text">Ahmed Hamdy<em>Software Engineer</em></span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#work" data-nav>Work</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#journey" data-nav>Journey</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <div class="nav__right">
+      <span class="pill pill--live"><i></i>Open to work</span>
+      <a class="btn btn--sm" href="#contact" data-magnetic><span>Say hello</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="aurora aurora--a"></div>
+      <div class="aurora aurora--b"></div>
+      <div class="aurora aurora--c"></div>
+      <div class="hero__grid"></div>
+      <canvas class="hero__canvas" id="field"></canvas>
+      <div class="hero__vignette"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow" data-reveal>
+          <span class="eyebrow__line"></span>Portfolio, 2026
+        </p>
+
+        <h1 class="hero__title">
+          <span class="line"><span class="hero__name-a" data-split>Ahmed</span></span>
+          <span class="line"><span class="hero__name-b" data-split>Hamdy</span></span>
+        </h1>
+
+        <p class="hero__role" data-reveal data-delay="1">
+          <span class="hero__role-fixed">Software Engineer</span>
+          <span class="hero__rotator" id="rotator" aria-live="polite"></span>
+        </p>
+
+        <p class="hero__lead" data-reveal data-delay="2">
+          I&rsquo;m on the ASP.NET track at Route Academy, building with C# and object-oriented
+          design, and I ship Arabic-first tools that people actually use.
+        </p>
+
+        <div class="hero__actions" data-reveal data-delay="3">
+          <a class="btn btn--primary" href="#work" data-magnetic>
+            <span>View selected work</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact" data-magnetic><span>Get in touch</span></a>
+        </div>
+
+        <ul class="hero__meta" data-reveal data-delay="4">
+          <li><span class="dot"></span>Alexandria, Egypt</li>
+          <li><span class="mono" id="clock">--:--</span> local time</li>
+          <li><a href="https://github.com/AhmedHamdyAhmed258356" target="_blank" rel="noopener">github.com/AhmedHamdyAhmed258356</a></li>
+        </ul>
+      </div>
+
+      <aside class="hero__card-wrap" data-reveal data-delay="3">
+        <div class="id-card tilt" data-tilt>
+          <div class="id-card__media" id="media">
+            <img class="id-card__img" id="portrait" src="assets/photo-b.jpg" alt="Ahmed Hamdy in Istanbul" decoding="async">
+            <span class="id-card__mono">AH</span>
+            <span class="pill pill--live"><i></i>Available</span>
+          </div>
+          <div class="id-card__body">
+            <p class="id-card__name">Ahmed Hamdy</p>
+            <p class="id-card__sub">.NET ecosystem &middot; C# &middot; ASP.NET</p>
+            <dl class="id-card__rows">
+              <div><dt>Now</dt><dd>ASP.NET (C50), Route Academy</dd></div>
+              <div><dt>Study</dt><dd>IT, Borg El Arab Technological University</dd></div>
+              <div><dt>Building</dt><dd>Arabic-first tools and stories</dd></div>
+            </dl>
+            <div class="id-card__foot">
+              <span class="mono">EST. 2025</span>
+              <span class="mono">31.20&deg;N 29.92&deg;E</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <a class="scroll-cue" href="#work" aria-label="Scroll to work">
+      <span>Scroll</span><i></i>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>C#</span><b>✳</b><span>OOP</span><b>✳</b><span>ASP.NET</span><b>✳</b><span>JavaScript</span><b>✳</b><span>Java</span><b>✳</b><span>HTML &amp; CSS</span><b>✳</b><span>Git</span><b>✳</b><span>GitHub Pages</span><b>✳</b>
+      <span>C#</span><b>✳</b><span>OOP</span><b>✳</b><span>ASP.NET</span><b>✳</b><span>JavaScript</span><b>✳</b><span>Java</span><b>✳</b><span>HTML &amp; CSS</span><b>✳</b><span>Git</span><b>✳</b><span>GitHub Pages</span><b>✳</b>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-reveal><span class="kicker__num">01</span>Selected work</p>
+        <h2 class="section__title" data-reveal data-delay="1">Things I&rsquo;ve built<br><em>so far.</em></h2>
+      </div>
+      <p class="section__note" data-reveal data-delay="2">
+        Three projects: a live Arabic tools site, a nightly horror channel, and a catalogue store
+        I&rsquo;m building. Each one opens a page with the screens and what I actually did.
+      </p>
+    </div>
+
+    <div class="work">
+      <article class="card card--shot tilt card--feature" data-tilt data-reveal style="--g1:#ff5a24;--g2:#7c2d12">
+        <a aria-label='Adawat, open the case study' class='card__open' href='/work-adawat'></a>
+        <div class="card__art">
+          <img class="card__shot" src="assets/work/adawat.jpg" alt="The Adawat home page with its search box and category grid" loading="lazy" decoding="async">
+          <span class="card__chip mono">Live &middot; 66 pages</span>
+        </div>
+        <div class="card__body">
+          <div class="card__title">
+            <h3>Adawat</h3>
+            <span class="card__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          </div>
+          <p>A free toolbox for Arabic speakers: age and loan calculators, zakat, BMI, calories, and Hijri date conversion. Sixty-six pages, no sign-up, no ads, built to work on a phone with a slow connection.</p>
+          <div class="card__tags"><span>JavaScript</span><span>Arabic UI</span><span>GitHub Pages</span></div>
+          <div class="card__links">
+            <a class="is-live" href="https://ahmedhamdyahmed258356.github.io/adawat/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/AhmedHamdyAhmed258356/adawat" target="_blank" rel="noopener">Source</a>
+            <a href='/work-adawat'>Case study</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--shot tilt" data-tilt data-reveal style="--g1:#38bdf8;--g2:#0c2d48">
+        <a aria-label='Hekayat El3otma, open the case study' class='card__open' href='/work-hekayat'></a>
+        <div class="card__art">
+          <img class="card__shot" src="assets/work/hekayat.jpg" alt="The Hekayat El3otma channel page with its latest episodes" loading="lazy" decoding="async">
+          <span class="card__chip mono">YouTube &middot; 33 videos</span>
+        </div>
+        <div class="card__body">
+          <div class="card__title">
+            <h3>Hekayat El3otma</h3>
+            <span class="card__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          </div>
+          <p>An Egyptian-Arabic horror channel I run: serialised stories narrated in colloquial Arabic, a new episode most nights. Story, voice and artwork are built with AI tools, then cut and published by hand.</p>
+          <div class="card__tags"><span>Storytelling</span><span>Production</span><span>YouTube</span></div>
+          <div class="card__links">
+            <a class="is-live" href="https://www.youtube.com/@HekayatEl3otmaOfficial" target="_blank" rel="noopener">Watch the channel</a>
+            <a href='/work-hekayat'>Case study</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--shot tilt" data-tilt data-reveal style="--g1:#d9a441;--g2:#4a3312">
+        <a aria-label='Souq, open the case study' class='card__open' href='/work-souq'></a>
+        <div class="card__art">
+          <img class="card__shot" src="assets/work/souq.jpg" alt="The Souq entry page: a fox in a grey hoodie on a warm ground, next to the Souq wordmark" loading="lazy" decoding="async">
+          <span class="card__chip mono">Catalogue &middot; 85 objects</span>
+        </div>
+        <div class="card__body">
+          <div class="card__title">
+            <h3>Souq</h3>
+            <span class="card__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          </div>
+          <p>A catalogue store I&rsquo;m building in Cairo: 85 objects across six departments, every price in EGP, and a bag that follows you between pages. The storefront is live; checkout is the next piece.</p>
+          <div class="card__tags"><span>Storefront</span><span>Arabic &amp; English</span><span>In build</span></div>
+          <div class="card__links">
+            <a class="is-live" href="https://souq-indol.vercel.app" target="_blank" rel="noopener">Open the store</a><a href="https://souq-motion-preview.pages.dev/entry" target="_blank" rel="noopener">Entry page</a>
+            <a href='/work-souq'>Case study</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section--about" id="about">
+    <div class="about">
+      <div class="about__side">
+        <p class="kicker" data-reveal><span class="kicker__num">02</span>About</p>
+        <h2 class="section__title" data-reveal data-delay="1">Backend first,<br><em>detail obsessed.</em></h2>
+        <div class="about__side-note" data-reveal data-delay="2">
+          <span><strong>Now</strong><br>ASP.NET C50 at Route Academy</span>
+          <span><strong>Also</strong><br>Java restaurant app, university project</span>
+          <span><strong>Open to</strong><br>Junior .NET roles and freelance work</span>
+        </div>
+      </div>
+
+      <div class="about__main">
+        <p class="about__lead" data-reveal>
+          I&rsquo;m a software engineering student in Alexandria and a .NET developer in training at
+          Route Academy. Most of what I build starts the same way: a real problem in front of me,
+          then an app that removes it.
+        </p>
+        <p data-reveal data-delay="1">
+          I work in C# and I&rsquo;m partway through the ASP.NET track at Route Academy. JavaScript
+          is what I have actually shipped with, and Java is what my university project uses.
+          Outside coursework I run Adawat, a live Arabic tools site, Hekayat El3otma, a nightly
+          Arabic horror channel, and Souq, a storefront I&rsquo;m building.
+        </p>
+        <p data-reveal data-delay="2">
+          I care about the unglamorous parts: data models that hold up, code that reads clearly,
+          and screens someone can use without a manual. That is the difference between a demo and
+          something a person depends on.
+        </p>
+
+        <div class="stats" data-reveal data-delay="3">
+          <div class="stat"><span class="stat__num" data-count="66">0</span><span class="stat__label">Pages live on Adawat</span></div>
+          <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__label">Public repositories</span></div>
+          <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Projects live</span></div>
+        </div>
+
+        <div class="stack" data-reveal data-delay="4">
+          <div class="stack__group">
+            <h3>Languages</h3>
+            <ul><li>C#</li><li>JavaScript</li><li>Java</li><li>SQL</li><li>HTML &amp; CSS</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Route C50</h3>
+            <ul><li>C# fundamentals</li><li>OOP</li><li>ASP.NET, in progress</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Building with</h3>
+            <ul><li>JavaScript apps</li><li>Responsive layouts</li><li>GitHub Pages</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Tooling</h3>
+            <ul><li>Git &amp; GitHub</li><li>VS Code</li><li>Chrome DevTools</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="section" id="journey">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-reveal><span class="kicker__num">03</span>Journey</p>
+        <h2 class="section__title" data-reveal data-delay="1">Where it&rsquo;s going.</h2>
+      </div>
+      <p class="section__note" data-reveal data-delay="2">
+        Two tracks at once: a degree in information technology, and a professional ASP.NET track
+        at Route Academy. Everything here is built between the two.
+      </p>
+    </div>
+
+    <ol class="journey">
+      <li class="j" data-reveal>
+        <span class="j__year mono">Now</span>
+        <div class="j__body">
+          <h3>ASP.NET track, Route Academy <span class="j__tag">C50</span></h3>
+          <p>C# fundamentals and object-oriented design behind me, ASP.NET ahead. Weekly
+            assignments submitted as public GitHub repositories.</p>
+        </div>
+      </li>
+      <li class="j" data-reveal data-delay="1">
+        <span class="j__year mono">2026</span>
+        <div class="j__body">
+          <h3>Information Technology, Borg El Arab Technological University</h3>
+          <p>Studying IT in Alexandria, with the coursework pointed at the same ground I build on,
+            from Java and OOP to web basics.</p>
+        </div>
+      </li>
+      <li class="j" data-reveal data-delay="2">
+        <span class="j__year mono">2026</span>
+        <div class="j__body">
+          <h3>Adawat, Hekayat El3otma and Souq</h3>
+          <p>Shipped a 66-page Arabic tools site that is live today, launched a nightly Arabic
+            horror channel from scratch, and put a storefront catalogue online.</p>
+        </div>
+      </li>
+      <li class="j" data-reveal data-delay="3">
+        <span class="j__year mono">2025</span>
+        <div class="j__body">
+          <h3>First lines of code</h3>
+          <p>Started with JavaScript and small web apps, which is where I learned that the hard
+            part of a project is rarely the screen in front of you.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact__glow" aria-hidden="true"></div>
+    <p class="kicker" data-reveal><span class="kicker__num">04</span>Contact</p>
+    <h2 class="contact__title" data-reveal data-delay="1">
+      Let&rsquo;s build something<br><em>worth shipping.</em>
+    </h2>
+    <p class="contact__lead" data-reveal data-delay="2">
+      I&rsquo;m open to junior .NET roles, internships and freelance work on web apps and small
+      internal tools. Tell me what you need and I&rsquo;ll tell you how I&rsquo;d build it.
+    </p>
+    <div class="contact__actions" data-reveal data-delay="3">
+      <a class="btn btn--primary btn--lg" href="mailto:ah0934446@gmail.com" data-magnetic>
+        <span>ah0934446@gmail.com</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/ahmed-hamdy-ahmed-hassan-fouda-61683536b" target="_blank" rel="noopener" data-magnetic>
+        <span>LinkedIn</span>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="https://github.com/AhmedHamdyAhmed258356" target="_blank" rel="noopener" data-magnetic>
+        <span>GitHub</span>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="https://wa.me/201027258037" target="_blank" rel="noopener" data-magnetic>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <span class="mono">Ahmed Hamdy &middot; Alexandria, Egypt</span>
+      <span class="mono" id="clock2">--:--</span>
+      <div class="footer__links">
+        <a class="mono" href="https://github.com/AhmedHamdyAhmed258356" target="_blank" rel="noopener">GitHub</a>
+        <a class="mono" href="https://www.linkedin.com/in/ahmed-hamdy-ahmed-hassan-fouda-61683536b" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="mono" href="mailto:ah0934446@gmail.com">Email</a>
+      </div>
+      <a class="mono" href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
